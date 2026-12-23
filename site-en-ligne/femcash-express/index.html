@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FEMCASH EXPRESS – une application de l’AJDE</title>
+<meta name="description" content="FEMCASH EXPRESS, l’application de l’AJDE pour les femmes entrepreneures : ventes, produits, stock, clientes, calcul du bénéfice et idées pour vendre plus.">
+<meta property="og:title" content="FEMCASH EXPRESS – une application de l’AJDE">
+<meta property="og:description" content="FEMCASH EXPRESS, l’application de l’AJDE pour les femmes entrepreneures : ventes, produits, stock, clientes, calcul du bénéfice et idées pour vendre plus.">
+<meta property="og:image" content="/activites/img/femme-boost-soutien.jpg">
+<meta name="theme-color" content="#9b5420">
+<link rel="icon" href="/framerusercontent.com-mirror/sites/icons/default-favicon-light.v1.png">
+<link rel="apple-touch-icon" href="/framerusercontent.com-mirror/sites/icons/default-touch-icon.v3.png">
+<link rel="stylesheet" href="/activites/style.css">
+<link rel="stylesheet" href="/femcash-express/femcash.css?v=4">
+</head>
+<body>
+<header class="nav"><div class="nav-in">
+<a class="logo" href="/"><img src="/marque/ajde-logo.png" alt="AJDE – Association des Jeunes Dames Entreprenantes"></a>
+<nav class="liens"><a href="/">Accueil</a><a href="/blog">Blog</a><a href="/contact">Contact</a><a href="/femcash-express/" aria-current="page" style="color:var(--encre)">FEMCASH EXPRESS</a><a href="/soutenir-ajde/">Soutenir l’AJDE</a></nav>
+</div></header>
+<div class="fx" id="fx">
+
+<div class="fx-bar"><div class="fx-bar-in">
+  <button class="fx-marque" type="button" data-vue="accueil" aria-label="FEMCASH EXPRESS – accueil de l’application">FEMCASH<span>EXPRESS</span></button>
+  <nav class="fx-liens" data-pour="invitee membre" aria-label="Sections">
+    <a href="#services" data-ancre>Services</a><a href="#comment" data-ancre>Comment ça marche</a><a href="#experience" data-ancre>Expérience</a>
+    <button class="bp pt" type="button" data-commencer>Commencer</button>
+  </nav>
+  <div class="fx-user" data-pour="tableau" hidden>
+    <span class="fx-chip"><span class="fx-av" data-initiales></span><span data-nom></span></span>
+    <button class="fx-out" type="button" data-deconnexion><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>Déconnexion</button>
+  </div>
+  <button class="fx-burger" type="button" aria-label="Menu de l’application" aria-expanded="false" data-burger><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+</div>
+<div class="fx-mob" data-mob>
+  <div data-pour="invitee membre"><a href="#services" data-ancre>Services</a><a href="#comment" data-ancre>Comment ça marche</a><a href="#experience" data-ancre>Expérience</a><button class="bp" type="button" data-commencer>Commencer</button></div>
+  <div data-pour="tableau" hidden><span class="fx-chip" style="display:flex;margin:4px 8px 8px"><span class="fx-av" data-initiales></span><span data-nom></span></span><button class="fx-out" type="button" data-deconnexion style="display:flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>Déconnexion</button></div>
+</div></div>
+
+<main>
+<!-- ============ Accueil de l'application ============ -->
+<div data-ecran="accueil">
+<section class="fx-hero"><div class="in">
+  <div>
+    <span class="fx-badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.94 14.06 4 20M12 2l1.6 4.4L18 8l-4.4 1.6L12 14l-1.6-4.4L6 8l4.4-1.6Z"/><path d="M20 14v4M22 16h-4"/></svg>La mini-app n°1 pour les entrepreneures</span>
+    <h1>VENDS <span class="p">PLUS.</span><br>GÈRE <span class="a">MIEUX.</span><br>ENCAISSE <span class="p">PLUS.</span></h1>
+    <p>La mini-app pensée pour les femmes entrepreneures africaines qui veulent développer leurs ventes et structurer leur business facilement.</p>
+    <div class="fx-btns"><button class="bp" type="button" data-commencer>Crée ton compte <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button><a class="bs" href="#comment" data-ancre>Voir comment ça marche</a></div>
+  </div>
+  <div class="fx-photo">
+    <img src="/activites/img/femme-boost-soutien.jpg" alt="Deux entrepreneures de l’AJDE, souriantes" width="1200" height="801">
+    <div class="fx-flot h"><span class="fx-rond"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></span><div><small>Ventes du jour</small><b>+45 000 FCFA</b></div></div>
+    <button class="fx-flot b fx-flot-btn" type="button" data-chat-ouvrir><span class="fx-rond or"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.94 14.06 4 20M12 2l1.6 4.4L18 8l-4.4 1.6L12 14l-1.6-4.4L6 8l4.4-1.6Z"/><path d="M20 14v4M22 16h-4"/></svg></span><div><b style="font-size:15px">Assistant business actif</b><small>Pose-moi tes questions →</small></div></button>
+  </div>
+</div></section>
+
+<section class="fx-sec creme" id="services"><div class="in">
+  <div class="fx-titre"><h2>Tout ce dont tu as besoin pour <span class="a">réussir</span></h2><p>Une interface simple et puissante conçue spécifiquement pour les défis des entrepreneures d’aujourd’hui.</p></div>
+  <div class="fx-cartes"><article class="fx-carte"><div class="fx-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div><h3>Gestion des ventes</h3><p>Enregistrez chaque transaction en un clic et suivez votre croissance.</p></article><article class="fx-carte"><div class="fx-ic or"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg></div><h3>Catalogue produits</h3><p>Organisez vos stocks et présentez vos produits de manière professionnelle.</p></article><article class="fx-carte"><div class="fx-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></div><h3>Suivi des revenus</h3><p>Visualisez vos profits et dépenses avec des graphiques clairs.</p></article><article class="fx-carte"><div class="fx-ic or"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg></div><h3>Assistant marketing</h3><p>Générez des idées de posts et des stratégies pour attirer plus de clients.</p></article><article class="fx-carte"><div class="fx-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Gestion clients</h3><p>Gardez un historique de vos clientes fidèles et relancez-les facilement.</p></article><article class="fx-carte"><div class="fx-ic or"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6M10 22h4"/></svg></div><h3>Stratégies business</h3><p>Accédez à des conseils d’experts adaptés au marché africain.</p></article></div>
+</div></section>
+
+<section class="fx-sec"><div class="in"><div class="fx-sombre">
+  <div style="position:relative"><h2>Ton business sous contrôle, <span>en un seul écran</span></h2>
+  <p>Plus besoin de cahiers ou de calculatrices compliquées. FEMCASH EXPRESS centralise toutes vos données pour vous donner une vision claire de votre succès.</p>
+  <button class="bp" type="button" data-commencer>Tester gratuitement</button></div>
+  <div class="fx-mock" aria-label="Exemple de tableau de bord">
+    <div class="fx-mock-h">Aperçu du mois<span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg></span></div>
+    <div class="fx-mock-k"><div><small>Ventes</small><b>128 500 F</b></div><div><small>Profit</small><b class="ok">+24,8 %</b></div></div>
+    <div class="fx-mock-g"><header><span>Croissance hebdo.</span><span>Mars 2024</span></header><div class="fx-barres"><i style="height:40%"></i><i style="height:62%"></i><i style="height:48%"></i><i style="height:78%"></i><i style="height:58%"></i><i style="height:92%"></i><i style="height:70%"></i></div></div>
+  </div>
+</div></div></section>
+
+<section class="fx-sec" id="experience" style="padding-top:24px"><div class="in"><div class="fx-exp">
+  <div class="fx-exp-ph"><img src="/activites/img/formation-masterclass-1.jpg" alt="Une entrepreneure de l’AJDE reçoit son certificat" width="1024" height="864">
+  <div class="fx-score"><b>98%</b><small>Satisfaction client</small></div></div>
+  <div><h2>Une expérience pensée pour <span class="p">ton autonomie</span></h2><ul class="fx-points"><li><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Gain de temps considérable au quotidien</li><li><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Augmentation réelle des ventes par l’analyse</li><li><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Interface ultra-simple, même sans être pro du digital</li><li><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Pensé pour les réalités des entrepreneures africaines</li></ul></div>
+</div></div></section>
+
+<section class="fx-sec creme" id="comment"><div class="in">
+  <div class="fx-titre"><h2>Comment ça <span class="p">marche&nbsp;?</span></h2><p>Simple, rapide et efficace. Comme ton business.</p></div>
+  <div class="fx-etapes"><div class="fx-etape"><span class="n">01</span><h3>Crée ton compte</h3><p>Inscris-toi en 30 secondes avec ton numéro ou ton email.</p></div><div class="fx-etape"><span class="n">02</span><h3>Ajoute tes produits</h3><p>Enregistre tes produits, fixe tes prix et ton stock.</p></div><div class="fx-etape"><span class="n">03</span><h3>Gère tes ventes</h3><p>Enregistre tes commandes et encaisse tes paiements.</p></div><div class="fx-etape"><span class="n">04</span><h3>Développe ton business</h3><p>Analyse tes chiffres et utilise les idées pour vendre plus.</p></div></div>
+</div></section>
+
+<section class="fx-sec"><div class="in"><div class="fx-cta">
+  <h2>Prête à transformer ton business en machine à cash ?</h2>
+  <p>Rejoins des milliers de femmes entrepreneures qui ont déjà sauté le pas vers la réussite financière.</p>
+  <button class="bp" type="button" data-commencer>Crée ton compte</button>
+</div></div></section>
+</div>
+
+<!-- ============ Inscription / connexion ============ -->
+<section class="fx-reg" data-ecran="inscription" hidden><div class="in"><div class="boite">
+  <div class="fx-titre"><h2>Crée ton compte</h2><p>Crée ton espace en quelques secondes pour commencer à gérer ton business.</p></div>
+  <div class="fx-form">
+    <div class="fx-onglets" role="tablist"><button type="button" role="tab" aria-selected="true" data-onglet="creer">Créer mon compte</button><button type="button" role="tab" aria-selected="false" data-onglet="connexion">J’ai déjà un compte</button></div>
+    <form data-form="creer" novalidate>
+      <p class="fx-err" data-err hidden></p>
+      <label class="fx-champ"><span>Ton nom complet</span><input name="nom" autocomplete="name" placeholder="Ex : Aïcha Koné" required></label>
+      <label class="fx-champ"><span>Ton numéro ou ton email</span><input name="contact" autocomplete="username" placeholder="Ex : 07 59 33 33 07" required></label>
+      <label class="fx-champ"><span>Choisis un code secret (au moins 4 chiffres)</span><input name="code" type="password" inputmode="numeric" autocomplete="new-password" placeholder="••••" required></label>
+      <button class="bp" type="submit">Créer mon compte <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+    </form>
+    <form data-form="connexion" novalidate hidden>
+      <p class="fx-err" data-err hidden></p>
+      <label class="fx-champ"><span>Ton numéro ou ton email</span><input name="contact" autocomplete="username" placeholder="Ex : 07 59 33 33 07" required></label>
+      <label class="fx-champ"><span>Ton code secret</span><input name="code" type="password" inputmode="numeric" autocomplete="current-password" placeholder="••••" required></label>
+      <button class="bp" type="submit">Me connecter <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+    </form>
+    <p class="fx-note">Ton espace et tes chiffres sont enregistrés sur ce téléphone ou cet ordinateur. Pense à télécharger une sauvegarde depuis ton tableau de bord.</p>
+  </div>
+</div></div></section>
+
+<!-- ============ Tableau de bord ============ -->
+<section class="fx-dash" data-ecran="tableau" hidden><div class="in">
+  <div class="fx-dh">
+    <div><h1>Tableau de bord</h1><p>Bienvenue, <span data-prenom></span> ! Voici l’état de ton business aujourd’hui.</p></div>
+    <div class="fx-dh-act">
+      <button class="fx-cloche" type="button" aria-label="Alertes" aria-expanded="false" data-cloche><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><i data-point hidden></i></button>
+      <div class="fx-alertes" data-alertes hidden></div>
+      <button class="bp" type="button" data-nouveau><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Nouveau produit</span></button>
+    </div>
+  </div>
+
+  <div class="fx-bienvenue" data-bienvenue hidden>
+    <div><h2>🎉 Ton espace est prêt !</h2><p>Voici ton tableau de bord. Commence par ajouter ton premier produit : tu pourras ensuite enregistrer tes ventes et suivre ton argent.</p></div>
+    <div class="fx-bienvenue-b"><button class="bp" type="button" data-premier>Ajouter mon premier produit</button><button class="bs" type="button" data-chat-ouvrir>Poser une question à l’assistant</button></div>
+  </div>
+
+  <div class="fx-panneau" data-panneau-ajout hidden>
+    <h3>Ajouter un nouveau produit</h3>
+    <form class="fx-ajout" data-form="produit">
+      <label class="fx-champ"><span>Nom du produit</span><input name="nom" required placeholder="Ex : Savon artisanal"></label>
+      <label class="fx-champ"><span>Prix (FCFA)</span><input name="prix" type="number" min="0" step="1" required placeholder="Ex : 5000"></label>
+      <label class="fx-champ"><span>Stock initial</span><input name="stock" type="number" min="0" step="1" required placeholder="Ex : 20"></label>
+      <label class="fx-champ"><span>Ventes initiales</span><input name="ventes" type="number" min="0" step="1" placeholder="Ex : 0"></label>
+      <button class="bp" type="submit">Ajouter</button>
+    </form>
+  </div>
+
+  <div class="fx-stats" data-stats></div>
+
+  <div class="fx-grille">
+    <div class="fx-col">
+      <div class="fx-boite">
+        <div class="fx-boite-h"><h3>Produits populaires</h3><button class="fx-lien" type="button" data-voir-tout>Voir tout</button></div>
+        <div class="fx-table"><table><thead><tr><th>Produit</th><th>Prix</th><th>Stock</th><th>Ventes</th><th>Total vente</th><th><span class="sr" style="position:absolute;left:-9999px">Actions</span></th></tr></thead><tbody data-produits></tbody></table></div>
+        <div class="fx-vide" data-produits-vide>Aucun produit pour le moment. Clique sur « Nouveau produit » pour ajouter le premier.</div>
+      </div>
+      <div class="fx-outils">
+        <div class="fx-outil">
+          <h3><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></span>Calcul du bénéfice</h3>
+          <form data-form="calcul" novalidate>
+            <label class="fx-champ"><span>Coût du produit (FCFA)</span><input name="cout" type="number" min="0" placeholder="Ex : 3000"></label>
+            <label class="fx-champ"><span>Prix de vente (FCFA)</span><input name="vente" type="number" min="0" placeholder="Ex : 5000"></label>
+            <button class="bp" type="submit">Calculer</button>
+          </form>
+          <div class="fx-res" data-resultat hidden></div>
+        </div>
+        <div class="fx-outil">
+          <h3><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6M10 22h4"/></svg></span>Idées pour vendre</h3>
+          <div class="fx-idee attente" data-idee>Clique sur le bouton pour booster tes ventes !</div>
+          <button class="bp" type="button" data-idee-btn>Générer une nouvelle idée</button>
+        </div>
+      </div>
+    </div>
+    <div class="fx-col">
+      <div class="fx-assist">
+        <svg width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.94 14.06 4 20M12 2l1.6 4.4L18 8l-4.4 1.6L12 14l-1.6-4.4L6 8l4.4-1.6Z"/><path d="M20 14v4M22 16h-4"/></svg>
+        <h3>Assistant Business</h3>
+        <p data-conseil></p>
+        <button type="button" data-chat-ouvrir>Poser une question</button>
+        <button type="button" data-post-btn class="fx-sec-btn">Générer un post</button>
+        <div class="fx-post" data-post hidden></div>
+      </div>
+      <div class="fx-boite fx-cmds"><h3>Dernières commandes</h3><div data-commandes></div></div>
+      <div class="fx-boite fx-sauv"><p><b>Tes données restent sur cet appareil.</b> Télécharge une sauvegarde de temps en temps pour ne rien perdre, ou pour retrouver ton espace sur un autre téléphone.</p>
+        <button class="fx-lien" type="button" data-export>Télécharger une sauvegarde</button><button class="fx-lien" type="button" data-import>Importer une sauvegarde</button><input type="file" accept="application/json,.json" data-fichier hidden></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer class="fx-pied"><div class="in">
+  <div class="fx-pied-g">
+    <div><button class="fx-marque" type="button" data-vue="accueil">FEMCASH<span>EXPRESS</span></button>
+      <p>La plateforme n°1 pour l’autonomisation financière des femmes entrepreneures en Afrique.</p>
+      <div class="fx-rs"><a href="https://www.facebook.com/share/1EL4URurmA/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"/></svg></a><a href="https://www.instagram.com/association_ajde?igsh=MXVwYnphdnU2NTJ6bA==" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.2-4.35-2.62-6.78-6.98-6.98C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a><a href="https://www.linkedin.com/company/association-des-jeunes-dames-entreprenantes-ajde/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a><a href="https://wa.me/2250759333307" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.29A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg></a></div></div>
+    <div><h4>Liens utiles</h4><ul><li><a href="#services" data-ancre>Services</a></li><li><a href="#comment" data-ancre>Comment ça marche</a></li><li><a href="#experience" data-ancre>Expérience</a></li><li><button type="button" data-commencer>Commencer</button></li></ul></div>
+    <div><h4>Légal</h4><ul><li><button type="button" data-legal="conditions">Conditions d’utilisation</button></li><li><button type="button" data-legal="confidentialite">Politique de confidentialité</button></li><li><button type="button" data-legal="mentions">Mentions légales</button></li></ul></div>
+    <div><h4>Contact</h4><ul class="ct">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><a href="mailto:ajdeleadership@gmail.com">ajdeleadership@gmail.com</a></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span><a href="tel:+2250759333307">+225 07 59 33 33 07</a><br>Appel et <a href="https://wa.me/2250759333307" target="_blank" rel="noopener" style="text-decoration:underline">WhatsApp</a></span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Bingerville, Abidjan, Côte d’Ivoire</span></li></ul></div>
+  </div>
+  <div class="fx-bas"><span>© 2026 FEMCASH EXPRESS. Tous droits réservés.</span><a href="/"><img src="/marque/ajde-logo-clair.png" alt="">Une application de l’AJDE</a></div>
+</div></footer>
+
+<button class="fx-chat-flottant" type="button" data-chat-ouvrir aria-label="Ouvrir l’assistant business"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.94 14.06 4 20M12 2l1.6 4.4L18 8l-4.4 1.6L12 14l-1.6-4.4L6 8l4.4-1.6Z"/><path d="M20 14v4M22 16h-4"/></svg><span>Assistant</span></button>
+<div class="fx-chat" data-chat hidden role="dialog" aria-modal="true" aria-labelledby="fx-chat-titre">
+  <div class="fx-chat-boite">
+    <header class="fx-chat-h"><span class="fx-chat-av"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.94 14.06 4 20M12 2l1.6 4.4L18 8l-4.4 1.6L12 14l-1.6-4.4L6 8l4.4-1.6Z"/><path d="M20 14v4M22 16h-4"/></svg></span><div><b id="fx-chat-titre">Assistant Business</b><small data-chat-statut>En ligne · répond à tes questions business</small></div>
+      <button type="button" class="fx-chat-x" data-chat-fermer aria-label="Fermer l’assistant"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button></header>
+    <div class="fx-chat-fil" data-chat-fil aria-live="polite"></div>
+    <div class="fx-chat-sugg" data-chat-sugg></div>
+    <p class="fx-chat-note">Ne partage pas d’informations sensibles (code secret, code Mobile Money, numéro de pièce d’identité).</p>
+    <form class="fx-chat-form" data-chat-form><input name="q" autocomplete="off" maxlength="800" placeholder="Écris ta question…" aria-label="Ta question"><button class="bp" type="submit" aria-label="Envoyer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button></form>
+  </div>
+</div>
+</div>
+<script src="/femcash-express/femcash.js?v=4"></script>
+<script src="/femcash-express/assistant.js?v=5"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "ajde-site",
+  "private": true,
+  "type": "module",
+  "description": "Site de l'AJDE (pages statiques) et fonction /api/assistant de FEMCASH EXPRESS",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
+    "@google/genai": "^3.9.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
