@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AJDE accueil devenir membre</title>
+<meta name="claude:search" content="Aperçu de la page d'accueil du site d'une association de femmes entrepreneures, avec un parcours pour devenir membre : adhésion annuelle, répartition des membres, FAQ, galerie de photos d'activités qui défile et inscription à la liste de diffusion. Tons crème, brun et or, titres en serif.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lustria&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fdf7ea,#1e1209);--card:light-dark(#fff,#2b1a0e);--ink:light-dark(#3d200d,#f6ead6);--soft:light-dark(#6e4a2e,#d8c3a6);
+--brun:light-dark(#9b5420,#e5aa32);--fonce:#5c3115;--or:#e5aa32;--line:light-dark(#ecdcc0,#4a301b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Lustria,Georgia,serif;font-weight:400;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(36px,5vw,56px)}h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:21px}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.kick{font-weight:600;color:var(--brun);margin-bottom:.6em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;background:#9b5420;color:#fff;font-weight:600;text-decoration:none;border:0;font:600 16px Montserrat,sans-serif;cursor:pointer}
+.btn:hover{background:#5c3115}.btn.or{background:var(--or);color:#3d200d}.btn.ligne{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--brun)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+/* navigation */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .in{display:flex;align-items:center;gap:24px;padding:10px max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Lustria,serif;font-size:26px}
+.logo img{width:40px;height:40px}
+.menu{display:flex;gap:22px;margin-left:auto;font-weight:500;font-size:15px}
+.menu a{text-decoration:none}.menu a:hover{color:var(--brun)}
+nav .btn{min-height:44px;padding:0 20px}
+@media(max-width:900px){.menu{display:none}nav .btn{margin-left:auto}}
+
+/* héros */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero p.cit{font-size:18px;color:var(--soft)}
+.photo{position:relative}
+.photo img{width:100%;aspect-ratio:4/3.2;object-fit:cover;border-radius:28px;box-shadow:0 24px 60px -24px #5c311580}
+.chiffres{position:absolute;left:clamp(12px,3vw,28px);bottom:-28px;display:flex;gap:28px;background:var(--card);padding:14px 24px;border-radius:20px;box-shadow:0 14px 40px -16px #5c311566}
+.chiffres b{display:block;font:700 26px Montserrat,sans-serif;color:var(--brun)}
+.chiffres span{font-size:14px;color:var(--soft)}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.photo{order:-1}}
+
+/* avantages */
+.alt{background:light-dark(#f6ead3,#26170c)}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.carte{background:var(--card);border-radius:24px;padding:24px;box-shadow:0 10px 30px -20px #5c311555}
+.carte p{margin:0;color:var(--soft)}
+.ico{width:44px;height:44px;border-radius:50%;background:var(--or);display:grid;place-items:center;margin-bottom:14px}
+.ico svg{width:22px;height:22px;stroke:#3d200d;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* adhésion */
+.adh{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,48px);align-items:start}
+.prix{background:#5c3115;color:#fdf7ea;border-radius:28px;padding:clamp(28px,4vw,44px)}
+.prix .kick{color:var(--or)}
+.prix .m{font:700 clamp(48px,7vw,72px)/1 Montserrat,sans-serif;color:#f9da43}
+.prix .m small{font-size:20px;font-weight:600;color:#fdf7ea}
+.prix ul{list-style:none;padding:0;margin:22px 0 26px;display:grid;gap:10px}
+.prix li{padding-left:30px;position:relative}
+.prix li::before{content:"";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:50%;background:var(--or) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233d200d' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
+.etapes{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:e}
+.etapes li{counter-increment:e;display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;background:var(--card);border-radius:20px;padding:18px 20px}
+.etapes li::before{content:counter(e);width:44px;height:44px;border-radius:50%;background:var(--or);color:#3d200d;font-weight:700;font-size:18px;display:grid;place-items:center}
+.etapes b{display:block;margin-bottom:2px}.etapes span{color:var(--soft)}
+@media(max-width:820px){.adh{grid-template-columns:1fr}}
+
+/* membres */
+.barres{display:grid;gap:18px;margin-top:28px}
+.barre{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:center}
+.barre b{font:700 30px Montserrat,sans-serif;color:var(--brun);white-space:nowrap}
+.barre .t{display:flex;justify-content:space-between;font-weight:600;margin-bottom:6px}
+.barre .f{height:16px;border-radius:999px;background:var(--line);overflow:hidden}
+.barre .f i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#9b5420,#e5aa32)}
+.note{font-size:14px;color:var(--soft)}
+.membres{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:center}
+@media(max-width:820px){.membres{grid-template-columns:1fr}}
+
+/* présidente */
+.pres{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,4vw,48px);align-items:center;background:var(--card);border-radius:32px;padding:clamp(20px,4vw,40px)}
+.pres img{border-radius:24px;aspect-ratio:1;object-fit:cover;width:100%}
+.prix-badge{display:inline-block;background:var(--or);color:#3d200d;border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px;margin-bottom:12px}
+@media(max-width:720px){.pres{grid-template-columns:1fr}}
+
+/* galerie défilante */
+.galerie{overflow:hidden;padding-block:8px;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.piste{display:flex;gap:16px;width:max-content;animation:defile 70s linear infinite}
+.galerie:hover .piste,.galerie:focus-within .piste{animation-play-state:paused}
+.piste img{height:clamp(180px,24vw,280px);width:auto;border-radius:20px;object-fit:cover}
+@keyframes defile{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.piste{animation:none}.galerie{overflow-x:auto}}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px)}
+details{background:var(--card);border-radius:20px;margin-bottom:12px}
+summary{cursor:pointer;list-style:none;padding:18px 56px 18px 22px;font-weight:600;font-size:17px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:20px;top:50%;translate:0 -50%;width:30px;height:30px;border-radius:50%;background:var(--or);color:#3d200d;display:grid;place-items:center;font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding:0 22px 18px;margin:0;color:var(--soft)}
+@media(max-width:820px){.faq{grid-template-columns:1fr}}
+
+/* appel final */
+.appel{background:#9b5420;color:#fdf7ea;text-align:center}
+.appel h2{font-size:clamp(40px,7vw,80px);color:#fff}
+.appel p{margin-inline:auto;font-size:18px}
+
+/* liste de diffusion + pied */
+footer{background:#3d200d;color:#f3e4cc}
+.pied{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(3,minmax(0,.8fr));gap:32px}
+footer h3{font-size:19px;color:#fff}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+footer a{text-decoration:none}footer a:hover{color:var(--or)}
+.news{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px;align-items:center;background:#5c3115;border-radius:28px;padding:clamp(22px,4vw,40px);margin-bottom:56px}
+.news h2{color:#fff}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+input[type=text],input[type=email]{width:100%;min-height:48px;border-radius:14px;border:1px solid #8a5a35;background:#fdf7ea;color:#3d200d;padding:0 16px;font:16px Montserrat,sans-serif}
+label.cb{grid-column:1/-1;display:flex;gap:10px;font-size:14px;align-items:flex-start}
+label.cb input{width:20px;height:20px;margin-top:2px;accent-color:#e5aa32}
+form .btn{grid-column:1/-1;justify-self:start}
+#msg{grid-column:1/-1;margin:0;font-weight:600;color:#f9da43}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.copy{border-top:1px solid #5c3115;margin-top:40px;padding-top:20px;font-size:14px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+@media(max-width:820px){.pied,.news{grid-template-columns:1fr}form{grid-template-columns:1fr}}
+.apercu{background:var(--or);color:#3d200d;text-align:center;font-size:14px;font-weight:600;padding:8px 16px}
+</style>
+</head>
+<body>
+<div class="apercu">Aperçu des modifications proposées pour le site AJDE</div>
+
+<nav aria-label="Navigation principale"><div class="in">
+  <a class="logo" href="#accueil"><img src="img/icone.png" alt="">AJDE</a>
+  <div class="menu"><a href="#accueil">Accueil</a><a href="#activites">Nos activités</a><a href="#adhesion">Adhésion</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+  <a class="btn" href="https://forms.gle/kf5gBJeaJQotkPE29">Devenir membre</a>
+</div></nav>
+
+<header class="band" id="accueil"><div class="in hero">
+  <div>
+    <p class="kick">AJDE · Un réseau, une vision, des actions</p>
+    <h1>Ensemble bâtissons un avenir meilleur</h1>
+    <p class="cit">« Si tu rêves d’aller plus loin, de sortir de ta zone de confort, de bâtir un avenir à ton image et de t’entourer de femmes ambitieuses qui avancent avec force et solidarité, alors l’AJDE est l’élan qu’il te faut pour transformer ta vision en action. »</p>
+    <div class="row"><a class="btn" href="https://forms.gle/kf5gBJeaJQotkPE29">Devenir membre</a><a class="btn ligne" href="#adhesion">Découvrir l’adhésion</a></div>
+  </div>
+  <div class="photo">
+    <img src="img/groupe.jpg" alt="Des membres de l’AJDE réunies devant la bannière de l’association">
+    <div class="chiffres"><div><b>4000+</b><span>Femmes nous suivent</span></div><div><b>100+</b><span>Transformées</span></div></div>
+  </div>
+</div></header>
+
+<section class="band alt" id="avantages"><div class="in">
+  <p class="kick">Explorez nos avantages</p>
+  <h2>Là où les idées prennent vie, et les femmes prennent leur place</h2>
+  <p>Adhérer à l’AJDE, c’est intégrer un espace de croissance, de solidarité et de valorisation du potentiel féminin.</p>
+  <div class="grille" id="av"></div>
+</div></section>
+
+<section class="band" id="adhesion"><div class="in adh">
+  <div class="prix">
+    <p class="kick">Adhésion annuelle</p>
+    <div class="m">25 000 <small>FCFA / an</small></div>
+    <ul>
+      <li>Accès au réseau et au groupe WhatsApp des membres</li>
+      <li>Formations pour renforcer vos compétences</li>
+      <li>Expositions-ventes pour vendre vos produits</li>
+      <li>Activités de visibilité pour vous et vos projets</li>
+      <li>Sorties détentes et journées sport et bien-être</li>
+    </ul>
+    <a class="btn or" href="https://forms.gle/kf5gBJeaJQotkPE29">Devenir membre</a>
+  </div>
+  <div>
+    <p class="kick">Comment devenir membre ?</p>
+    <h2>Cinq étapes simples</h2>
+    <ol class="etapes">
+      <li><div><b>Identifiez votre profil</b><span>Vous êtes entrepreneure, e-commerçante ou salariée avec un projet ? L’AJDE vous accompagne.</span></div></li>
+      <li><div><b>Cliquez sur « Devenir membre »</b><span>Le bouton ouvre le formulaire d’adhésion en ligne.</span></div></li>
+      <li><div><b>Choisissez votre type d’adhésion</b><span>Membre premium ou membre active.</span></div></li>
+      <li><div><b>Réglez votre adhésion</b><span>25 000 FCFA par an.</span></div></li>
+      <li><div><b>Intégrez la communauté</b><span>Vous rejoignez le groupe WhatsApp de l’AJDE.</span></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="band alt" id="membres"><div class="in membres">
+  <div>
+    <p class="kick">Qui sont nos membres ?</p>
+    <h2>Un réseau de femmes qui entreprennent</h2>
+    <p>Plus de 200 membres, entrepreneures, e-commerçantes et salariées, réunies pour apprendre, vendre et grandir ensemble.</p>
+  </div>
+  <div>
+    <div class="barres" id="br"></div>
+    <p class="note" style="margin-top:16px">Les 25 % « Autres profils » sont à confirmer.</p>
+  </div>
+</div></section>
+
+<section class="band" id="qui"><div class="in">
+  <div class="pres">
+    <img src="img/presidente.jpg" alt="Bénédicte ARRA, présidente de l’AJDE">
+    <div>
+      <p class="kick">Qui sommes-nous ? · Créée le 24 mars 2023</p>
+      <h2>Bénédicte ARRA</h2>
+      <span class="prix-badge">Prix du Leadership Féminin Engagé 2025</span>
+      <p>Fondatrice et présidente de l’AJDE, l’Association des Jeunes Dames Entreprenantes, qui fait la promotion de l’entrepreneuriat féminin, de l’autonomisation économique et de l’épanouissement des femmes.</p>
+      <a class="btn" href="https://ajde-site-amber.vercel.app/presidente/">Découvrir son parcours</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt" id="activites"><div class="in">
+  <p class="kick">Activités</p>
+  <h2>Explorez nos activités</h2>
+  <div class="grille" id="ac" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))"></div>
+</div></section>
+
+<section class="band" aria-label="Photos de nos activités" style="padding-inline:0">
+  <div class="in" style="padding-inline:max(5vw,16px)"><p class="kick">En images</p><h2>Nos rencontres, nos actions</h2></div>
+  <div class="galerie" tabindex="0" aria-label="Galerie de photos qui défile, survolez pour mettre en pause"><div class="piste" id="pi"></div></div>
+</section>
+
+<section class="band alt" id="faq"><div class="in faq">
+  <div>
+    <p class="kick">FAQ adhésion</p>
+    <h2>Tout savoir avant de devenir membre</h2>
+    <a class="btn ligne" href="#contact">Nous contacter</a>
+  </div>
+  <div id="fq"></div>
+</div></section>
+
+<section class="band appel"><div class="in">
+  <h2>Rejoignez l’AJDE</h2>
+  <p>Une communauté de femmes ambitieuses qui se soutiennent pour structurer, financer et développer leur activité.</p>
+  <a class="btn or" href="https://forms.gle/kf5gBJeaJQotkPE29">Devenir membre</a>
+</div></section>
+
+<footer class="band" id="contact"><div class="in">
+  <div class="news">
+    <div><h2>Rejoignez notre liste de diffusion</h2><p>Actualités, événements et activités de l’AJDE, directement dans votre boîte mail.</p></div>
+    <form id="nl">
+      <label class="sr" for="nom">Nom</label><input id="nom" name="nom" type="text" placeholder="Nom *" required autocomplete="name">
+      <label class="sr" for="ent">Entreprise</label><input id="ent" name="entreprise" type="text" placeholder="Entreprise *" required autocomplete="organization">
+      <label class="sr" for="mail">Email</label><input id="mail" name="email" type="email" placeholder="Email *" required autocomplete="email" style="grid-column:1/-1">
+      <label class="cb"><input id="ok" type="checkbox" required>J’accepte de recevoir les communications de l’AJDE et que mes données soient utilisées à cette fin.</label>
+      <button class="btn or" type="submit">Je m’inscris</button>
+      <p id="msg" role="status"></p>
+    </form>
+  </div>
+  <div class="pied">
+    <div><img src="img/logo-clair.png" alt="AJDE, Association des Jeunes Dames Entreprenantes" style="width:220px;margin-bottom:16px"><p>L’Association des Jeunes Dames Entreprenantes accompagne les femmes entrepreneures à structurer, financer et développer leur business.</p></div>
+    <div><h3>Liens rapides</h3><ul><li><a href="#accueil">Accueil</a></li><li><a href="#activites">Nos activités</a></li><li><a href="#adhesion">Adhésion</a></li><li><a href="https://ajde-site-amber.vercel.app/presidente/">La présidente</a></li><li><a href="https://ajde-site-amber.vercel.app/soutenir-ajde/">Soutenir l’AJDE</a></li><li><a href="https://ajde-site-amber.vercel.app/femcash-express/">FEMCASH EXPRESS</a></li></ul></div>
+    <div><h3>Nos activités</h3><ul id="fa"></ul></div>
+    <div><h3>Contact</h3><ul><li>ajdeleadership@gmail.com</li><li>+225 07 59 33 33 07<br>Appel et WhatsApp</li><li>Bingerville, chefferie Adjin<br>Côte d’Ivoire</li><li><a class="btn or" href="https://forms.gle/kf5gBJeaJQotkPE29" style="margin-top:8px">Devenir membre</a></li></ul></div>
+  </div>
+  <div class="copy"><span>© 2026 AJDE – Association des Jeunes Dames Entreprenantes. Tous droits réservés.</span><span>Ensemble bâtissons un avenir meilleur</span></div>
+</div></footer>
+
+<script>
+{
+const svg=p=>`<div class="ico"><svg viewBox="0 0 24 24">${p}</svg></div>`;
+const I={
+ reseau:'<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M12 7.5v4M10 13l-3.5 3M14 13l3.5 3"/>',
+ etoile:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
+ porte:'<path d="M4 21h16M6 21V4h9v17M15 4l4 2v15M12 12h.01"/>',
+ micro:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/>',
+ coeur:'<path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/>',
+ drapeau:'<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
+ oeil:'<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+ medaille:'<circle cx="12" cy="14" r="6"/><path d="M9 3l3 5 3-5M12 11v3l2 1"/>',
+ livre:'<path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 5v16"/>',
+ sac:'<path d="M5 8h14l-1 13H6zM9 8V6a3 3 0 016 0v2"/>',
+ soleil:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/>',
+ sport:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
+ main:'<path d="M3 12l4-4 4 3 3-2 7 5M3 12v6h4l4 2 5-2 5-2"/>'
+};
+const av=[['reseau','Un réseau solide et inspirant'],['medaille','Une reconnaissance valorisante'],['porte','Une ouverture vers des opportunités'],['micro','Un espace d’expression et de leadership'],['coeur','Un soutien continu dans votre parcours'],['drapeau','Une appartenance à un mouvement engagé'],['oeil','Une visibilité accrue'],['etoile','Une valorisation de vos compétences']];
+document.getElementById('av').innerHTML=av.map(([i,t])=>`<div class="carte">${svg(I[i])}<h3 style="margin:0">${t}</h3></div>`).join('');
+
+const ac=[['livre','Formation','Des formations variées pour renforcer les compétences entrepreneuriales et professionnelles des femmes.'],['sac','Exposition-vente','Des événements pour que les entrepreneures fassent connaître et vendent leurs produits et services.'],['soleil','Sorties détentes','Des sorties pour enrichir les expériences et développer le réseau.'],['sport','Journée sportive et bien-être','Du sport et du bien-être pour prendre soin de soi et renforcer les liens entre membres.'],['oeil','Activité de visibilité','Des actions pour accroître la visibilité des membres et de leurs projets.'],['main','Action caritative','Un engagement pour des causes sociales et le soutien aux femmes et enfants en difficulté.']];
+document.getElementById('ac').innerHTML=ac.map(([i,t,d])=>`<div class="carte">${svg(I[i])}<h3>${t}</h3><p>${d}</p></div>`).join('');
+document.getElementById('fa').innerHTML=ac.map(a=>`<li><a href="#activites">${a[1]}</a></li>`).join('');
+
+const br=[[30,'Entrepreneures'],[30,'E-commerçantes'],[15,'Salariées'],[25,'Autres profils']];
+document.getElementById('br').innerHTML=br.map(([n,t])=>`<div class="barre"><b>${n} %</b><div><div class="t">${t}</div><div class="f"><i style="width:${n/30*100}%"></i></div></div></div>`).join('');
+
+const ph=Array.from({length:17},(_,i)=>`img/g${String(i+1).padStart(2,'0')}.jpg`);
+const one=ph.map(s=>`<img src="${s}" alt="Activité de l’AJDE">`).join('');
+document.getElementById('pi').innerHTML=one+one.replaceAll('alt="Activité de l’AJDE"','alt="" aria-hidden="true"');
+
+const fq=[['Qui peut devenir membre ?','L’AJDE est ouverte aux femmes entrepreneures, aux e-commerçantes et aux salariées qui veulent développer une activité ou rejoindre un réseau de femmes ambitieuses.'],['Combien coûte l’adhésion ?','L’adhésion est de 25 000 FCFA par an.'],['Que comprend l’adhésion ?','L’accès au réseau et au groupe WhatsApp des membres, aux formations, aux expositions-ventes, aux activités de visibilité, aux sorties détentes et aux journées sport et bien-être.'],['Comment devenir membre ?','Cliquez sur « Devenir membre », remplissez le formulaire en ligne, réglez votre adhésion, puis vous intégrez le groupe WhatsApp de l’AJDE.'],['Où se trouve l’AJDE ?','À Bingerville, chefferie Adjin, en Côte d’Ivoire. Vous pouvez nous joindre par appel ou WhatsApp au +225 07 59 33 33 07.']];
+document.getElementById('fq').innerHTML=fq.map(([q,r],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${r}</p></details>`).join('');
+
+const f=document.getElementById('nl');
+f.addEventListener('submit',e=>{e.preventDefault();document.getElementById('msg').textContent='Aperçu : sur le vrai site, cette inscription sera enregistrée.';f.querySelectorAll('input').forEach(i=>i.type==='checkbox'?i.checked=false:i.value='');});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
